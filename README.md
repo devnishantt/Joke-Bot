@@ -7,7 +7,7 @@ A simple Telegram bot built with Node.js that sends a random joke when the `/jok
 
 ## Prerequisites
 
-- Node.js (v14 or higher)  
+- Node.js 20 or newer  
 - A Telegram Bot Token from [BotFather](https://t.me/BotFather)
 
 ---
@@ -17,9 +17,9 @@ A simple Telegram bot built with Node.js that sends a random joke when the `/jok
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/your-username/telegram-joke-bot.git
-cd telegram-joke-bot
-````
+git clone https://github.com/devnishantt/Joke-Bot.git
+cd Joke-Bot
+```
 
 2. **Install dependencies:**
 
